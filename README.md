@@ -41,6 +41,7 @@ An interactive mapping and decision-support platform that identifies territories
 * Designed a diagnostic logic that separates confirmed issues, uncertain data and missing information.
 * Contributed to a structured data architecture and to the backend/frontend interface contract.
 * **Outcome:** an MVP mapping platform highlighting intervention priorities and action leads, helping local officials and technicians target ecological restoration efforts.
+* Link : https://reconnect-normandie.vercel.app
 
 `Python` `Data Analysis` `Geospatial Data / GIS` `Open Data` `Algorithm Design` `Backend Development` `Git`
 
